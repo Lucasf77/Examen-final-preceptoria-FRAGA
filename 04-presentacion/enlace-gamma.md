@@ -1,6 +1,7 @@
 # Presentación en Gamma
 
 - **Enlace público de Gamma:**
+https://gamma.app/docs/Convivencia-digital-en-3-ano-A-cjp729p0wunqvyq
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (tema, nombre, carrera)
